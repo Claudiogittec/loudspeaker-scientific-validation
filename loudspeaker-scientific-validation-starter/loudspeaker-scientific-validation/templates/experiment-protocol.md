@@ -1,0 +1,21 @@
+# Experiment Protocol Template
+
+- Experiment ID:
+- Objective/hypothesis:
+- Model/claim being tested:
+- Equipment and identifiers:
+- Calibration:
+- Setup diagram/photos:
+- Environmental conditions:
+- Sample/driver identity:
+- Procedure:
+- Raw-data location and format:
+- Repeat count:
+- Processing steps/scripts:
+- Uncertainty budget:
+- Acceptance criteria (predefined):
+- Results:
+- Deviations:
+- Conclusion:
+- Limitations:
+- Reviewer:

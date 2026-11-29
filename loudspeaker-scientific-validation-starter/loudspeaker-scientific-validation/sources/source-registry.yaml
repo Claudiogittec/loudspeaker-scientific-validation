@@ -1,0 +1,9 @@
+# Source records should be expanded with exact bibliographic metadata.
+sources:
+  - id: BASE-TECH-EXP-V2
+    title: "Base Técnica Expandida v2.0"
+    type: secondary_manual
+    status: "scientific_quarantine"
+    use: "study, discovery and hypotheses only; not a direct implementation source"
+    metadata_complete: false
+    notes: "Item-level audit required."

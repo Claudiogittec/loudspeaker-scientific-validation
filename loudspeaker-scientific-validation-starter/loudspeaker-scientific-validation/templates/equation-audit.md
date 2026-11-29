@@ -1,0 +1,26 @@
+# Equation Audit Template
+
+- ID:
+- Title:
+- Status:
+- Intended use:
+- Source (complete citation, edition, page/section, DOI/URL):
+- Original equation/claim:
+- Symbols and units (SI):
+- Definitions/conventions:
+- Independent derivation:
+- Dimensional check:
+- Physical interpretation:
+- Assumptions:
+- Domain of validity:
+- Limiting cases:
+- Analytical test cases:
+- Numerical validation:
+- Experimental validation:
+- Uncertainty:
+- Known limitations:
+- Competing models:
+- Verdict rationale:
+- Reviewer(s):
+- Revision history:
+- Downstream transfer / version:
